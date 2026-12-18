@@ -202,4 +202,4 @@ st.divider()
 st.caption(
     "Educational machine learning demonstration. "
     "This application is not a medical diagnostic tool."
-)
+) 
